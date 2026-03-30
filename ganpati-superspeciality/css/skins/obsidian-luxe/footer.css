@@ -1,0 +1,76 @@
+/* OBSIDIAN LUXE — FOOTER — True Black with Gold Line */
+.footer {
+  background: #0A0A0A; color: var(--color-text-secondary);
+  padding: var(--space-7xl) 0 var(--space-4xl);
+  border-top: 1px solid rgba(212, 165, 116, 0.15);
+}
+.footer h4 { color: var(--color-primary-accent); font-size: var(--font-size-sm); margin-bottom: var(--space-xl); font-family: var(--font-family); letter-spacing: 0.1em; text-transform: uppercase; }
+.footer a { color: var(--color-text-secondary); transition: color var(--transition-fast); }
+.footer a:hover { color: var(--color-primary-accent); }
+.footer p { color: var(--color-text-light); }
+
+.footer-grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: var(--space-4xl); padding-bottom: var(--space-4xl);
+  border-bottom: 1px solid rgba(212, 165, 116, 0.08);
+}
+
+.footer-logo {
+  display: flex; align-items: center; gap: var(--space-sm);
+  font-size: var(--font-size-xl); font-weight: 700; color: var(--color-white);
+  margin-bottom: var(--space-lg);
+}
+.footer-logo .logo-icon {
+  width: 40px; height: 40px; border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #D4A574, #C4956A);
+  display: flex; align-items: center; justify-content: center;
+  color: #0D0D0D; box-shadow: 0 4px 16px rgba(212, 165, 116, 0.25);
+}
+.footer-brand p { font-size: var(--font-size-sm); line-height: 1.7; margin-bottom: var(--space-xl); }
+
+.footer-social { display: flex; gap: var(--space-md); }
+.footer-social a {
+  width: 40px; height: 40px; border-radius: var(--radius-full);
+  border: 1px solid rgba(212, 165, 116, 0.2);
+  display: flex; align-items: center; justify-content: center;
+  transition: all var(--transition-normal); color: var(--color-text-light);
+}
+.footer-social a:hover {
+  background: var(--color-primary-accent); border-color: var(--color-primary-accent);
+  color: #0D0D0D; box-shadow: 0 0 20px rgba(212, 165, 116, 0.3);
+}
+
+.footer-column ul { display: flex; flex-direction: column; gap: var(--space-md); }
+.footer-column ul li a { font-size: var(--font-size-sm); }
+
+.footer-contact-item { display: flex; gap: var(--space-md); margin-bottom: var(--space-lg); }
+.footer-contact-item .icon {
+  width: 36px; height: 36px; border-radius: var(--radius-md);
+  background: rgba(212, 165, 116, 0.08);
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  color: var(--color-primary-accent);
+}
+.footer-contact-item .info { display: flex; flex-direction: column; gap: 2px; font-size: var(--font-size-sm); }
+
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding-top: var(--space-2xl); flex-wrap: wrap; gap: var(--space-lg);
+}
+.footer-bottom p { font-size: var(--font-size-sm); color: var(--color-text-light); }
+.footer-bottom-links { display: flex; gap: var(--space-xl); }
+.footer-bottom-links a { font-size: var(--font-size-sm); color: var(--color-text-light); }
+.footer-bottom-links a:hover { color: var(--color-primary-accent); }
+
+/* Mobile CTA Bar — Dark Glass */
+.mobile-cta-bar { display: none; }
+@media (max-width: 768px) {
+  .mobile-cta-bar {
+    display: block; position: fixed; bottom: 0; left: 0; right: 0; z-index: 999;
+    background: rgba(13, 13, 13, 0.95); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    border-top: 1px solid rgba(212, 165, 116, 0.1); padding: var(--space-md) var(--space-lg);
+  }
+  .cta-buttons { display: flex; gap: var(--space-md); }
+  .cta-buttons .btn { flex: 1; justify-content: center; font-size: var(--font-size-sm); padding: var(--space-md); border-radius: var(--radius-md); }
+  .footer-grid { grid-template-columns: 1fr; gap: var(--space-2xl); }
+  .footer { padding-bottom: 100px; }
+}

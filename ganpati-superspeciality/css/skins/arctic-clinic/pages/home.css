@@ -1,0 +1,191 @@
+/* =====================================================================
+   ARCTIC CLINIC — COMPLETE HOMEPAGE STYLES
+   Clinical Precision • Swiss Luxury • Shuffled Premium Sections
+   ===================================================================== */
+
+/* --- SECTION SHUFFLE: Move Doctors Up, Stats Down --- */
+[data-page="home"] main { 
+  display: flex !important; 
+  flex-direction: column !important; 
+}
+[data-page="home"] #hero        { order: 1 !important; }
+[data-page="home"] #doctors     { order: 2 !important; }
+[data-page="home"] #services    { order: 3 !important; }
+[data-page="home"] #why-us      { order: 4 !important; }
+[data-page="home"] .trust-stats { order: 5 !important; }
+[data-page="home"] #cta-section { order: 6 !important; }
+
+/* --- Hero Section: Clean & Atmospheric --- */
+body .hero {
+  position: relative !important;
+  overflow: hidden !important;
+  min-height: 80vh !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1920') center/cover no-repeat !important;
+  padding: 120px 0 !important;
+  border: none !important;
+}
+
+/* Remove base theme overlays */
+body .hero::before, body .hero::after, body .mesh-gradient {
+  display: none !important;
+  opacity: 0 !important;
+}
+
+/* Cinematic Radial Darkness Focus */
+body .hero .container::before {
+  content: '' !important;
+  position: absolute !important;
+  inset: -600px !important;
+  background: radial-gradient(circle at 35% 45%, rgba(10, 37, 64, 0.45) 0%, rgba(10, 37, 64, 0.95) 80%) !important;
+  z-index: -1 !important;
+}
+
+body .hero .container {
+  display: grid !important;
+  grid-template-columns: 1fr 1fr !important;
+  gap: 80px !important;
+  align-items: center !important;
+  position: relative !important;
+  z-index: 2 !important;
+  text-align: left !important;
+}
+
+body .hero-content h1 {
+  color: #FFFFFF !important;
+  font-size: 3.5rem !important;
+  font-weight: 800 !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.04em !important;
+  text-shadow: 0 4px 30px rgba(0,0,0,0.3) !important;
+  margin-bottom: 24px !important;
+}
+
+body .hero-badge {
+  background: rgba(0, 128, 128, 0.25) !important;
+  backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(0, 128, 128, 0.3) !important;
+  color: white !important;
+  padding: 10px 20px !important;
+  border-radius: 50px !important;
+  font-size: 0.85rem !important;
+  font-weight: 600 !important;
+  margin-bottom: 24px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 8px !important;
+}
+
+body .hero-subtitle {
+  color: rgba(255, 255, 255, 0.85) !important;
+  font-size: 1.125rem !important;
+  max-width: 500px !important;
+  margin-bottom: 40px !important;
+  line-height: 1.7 !important;
+}
+
+body .hero-image img {
+  width: 100% !important;
+  max-width: 520px !important;
+  border-radius: 24px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+  border: 2px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* --- Trust Stats Bar --- */
+body .trust-stats {
+  background: #FFFFFF !important;
+  padding: 60px 0 !important;
+  border-top: 1px solid #E2E8F0 !important;
+  border-bottom: 1px solid #E2E8F0 !important;
+  width: 100% !important;
+}
+body .trust-stats .container {
+  display: flex !important;
+  justify-content: center !important;
+  gap: 80px !important;
+  flex-wrap: wrap !important;
+}
+.stat-item { display: flex; align-items: center; gap: 16px; text-align: left; }
+.stat-item .stat-icon {
+  width: 52px; height: 52px; border-radius: 12px;
+  background: rgba(0, 128, 128, 0.08);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; color: #008080;
+}
+.stat-item .stat-info h4 { font-size: 1.25rem; font-weight: 700; color: #0F172A; }
+.stat-item .stat-info p { font-size: 0.875rem; color: #475569; }
+
+/* --- Doctor Section (Shuffled UP) --- */
+#doctors { background-color: #F8FAFC; width: 100%; }
+.doctor-card {
+  padding: 32px;
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  transition: all 0.4s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.doctor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(10, 37, 64, 0.08);
+  border-color: rgba(0, 128, 128, 0.2);
+}
+.doctor-card-photo {
+  width: 80px; height: 80px; border-radius: 50%; overflow: hidden;
+  border: 3px solid rgba(0, 128, 128, 0.1);
+}
+.doctor-card-photo img { width: 100%; height: 100%; object-fit: cover; }
+.doctor-card-info h3 { color: #0A2540; margin-bottom: 4px; }
+.doctor-card-info .speciality { color: #008080; font-weight: 600; font-size: 0.85rem; }
+
+/* --- Services & Expertise --- */
+#services { background-color: #FFFFFF; width: 100%; }
+.speciality-card {
+  text-align: center; padding: 48px 32px; border-radius: 16px;
+  border: 1px solid #E2E8F0; transition: all 0.4s ease;
+}
+.speciality-card:hover {
+  background: #0A2540 !important;
+  color: #FFFFFF !important;
+  transform: translateY(-10px);
+}
+.speciality-card:hover h3, .speciality-card:hover p { color: #FFFFFF !important; }
+.speciality-icon {
+  width: 64px; height: 64px; border-radius: 16px;
+  background: rgba(0, 128, 128, 0.08); margin: 0 auto 24px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.8rem; color: #008080;
+}
+.speciality-card:hover .speciality-icon { background: rgba(255,255,255,0.1); color: #FFFFFF; }
+
+/* --- Why Choose Us --- */
+#why-us { background-color: #F8FAFC; width: 100%; }
+.why-card {
+  text-align: center; padding: 40px; border-radius: 20px;
+  background: white; border: 1px solid #E2E8F0;
+}
+.why-icon {
+  width: 72px; height: 72px; border-radius: 50%;
+  background: rgba(0, 128, 128, 0.08); margin: 0 auto 24px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem; color: #008080;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 1024px) {
+  body .hero .container { grid-template-columns: 1fr !important; text-align: center !important; }
+  body .hero-content h1 { font-size: 2.8rem !important; }
+  body .hero-image { order: -1 !important; }
+  body .trust-stats .container { gap: 40px !important; }
+}
+
+@media (max-width: 768px) {
+  body .hero { min-height: 80vh !important; padding: 80px 0 !important; }
+  body .hero-content h1 { font-size: 2rem !important; }
+  body .trust-stats .container { flex-direction: column !important; align-items: center !important; }
+}

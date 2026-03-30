@@ -1,0 +1,29 @@
+/* OBSIDIAN LUXE — ABOUT PAGE */
+.about-story { padding: var(--space-7xl) 0; }
+.about-story-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: var(--space-5xl); align-items: center;
+}
+.about-story-image img {
+  border-radius: var(--radius-xl); width: 100%;
+  box-shadow: 0 0 40px rgba(212, 165, 116, 0.08), 0 16px 48px rgba(0, 0, 0, 0.5);
+  border: 2px solid rgba(212, 165, 116, 0.15);
+}
+.about-story-content .section-badge {
+  display: inline-block; background: transparent;
+  color: var(--color-primary-accent); font-size: var(--font-size-xs);
+  font-weight: 600; padding: 6px var(--space-lg); border-radius: 50px;
+  margin-bottom: var(--space-lg); letter-spacing: 0.15em; text-transform: uppercase;
+  border: 1px solid rgba(212, 165, 116, 0.3);
+}
+.about-story-content h2 { margin-bottom: var(--space-xl); }
+.about-story-content p { margin-bottom: var(--space-lg); }
+.stat-box .value {
+  display: block; font-size: var(--font-size-2xl); font-weight: 800;
+  color: var(--color-primary-accent); font-family: 'Outfit', sans-serif;
+}
+.stat-box .label { font-size: var(--font-size-sm); color: var(--color-text-secondary); }
+
+@media (max-width: 768px) {
+  .about-story-grid { grid-template-columns: 1fr; gap: var(--space-3xl); }
+}
